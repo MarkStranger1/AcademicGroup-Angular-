@@ -1,0 +1,11 @@
+<nav class="navbar">
+  <div class="nav-container">
+    <a class="nav-logo" routerLink="/welcome">Мой Angular Проект</a>
+
+    <ul class="nav-links">
+      <li><a routerLink="/welcome" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Главная</a></li>
+      <li><a routerLink="/about" routerLinkActive="active">О себе</a></li>
+      <li><a routerLink="/groups" routerLinkActive="active">Группы</a></li>
+    </ul>
+  </div>
+</nav>

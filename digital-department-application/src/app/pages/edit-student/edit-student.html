@@ -1,0 +1,48 @@
+<div class="edit-student-container">
+  <div class="form-card">
+    @if (loading) {
+      <p>Загрузка данных...</p>
+    } @else if (error) {
+      <p>{{ error }}</p>
+    } @else if (student) {
+      <h2>Редактирование студента</h2>
+
+      <form #editForm="ngForm" (ngSubmit)="onSubmit(editForm)">
+        <div class="form-group">
+          <label>ФИО:</label>
+          <input name="fullName" [(ngModel)]="student.fullName" required />
+        </div>
+
+        <div class="form-group">
+          <label>Год рождения:</label>
+          <input type="number" name="birthYear" [(ngModel)]="student.birthYear" required />
+        </div>
+
+        <div class="form-group">
+          <label>Группа:</label>
+          <select name="groupId" [(ngModel)]="student.groupId" required>
+            <option value="" disabled>Выберите группу...</option>
+            @for (group of groups; track group.id) {
+              <option [value]="group.id">{{ group.name }}</option>
+            }
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Курс:</label>
+          <input type="number" name="course" [(ngModel)]="student.course" required />
+        </div>
+
+        <div class="form-group">
+          <label>Год поступления:</label>
+          <input type="number" name="admissionYear" [(ngModel)]="student.admissionYear" required />
+        </div>
+
+        <div style="display:flex; gap:10px; justify-content:center; margin-top:12px;">
+          <button class="btn" [disabled]="!editForm.valid">Сохранить изменения</button>
+          <button class="btn" (click)="cancel()">Отмена</button>
+        </div>
+      </form>
+    }
+  </div>
+</div>

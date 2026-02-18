@@ -1,0 +1,39 @@
+<div class="add-student-container">
+  <div class="form-card">
+    <h2>Добавление нового студента</h2>
+
+    <form [formGroup]="studentForm" (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <label>ФИО:</label>
+        <input formControlName="fullName" placeholder="Введите ФИО" />
+      </div>
+
+      <div class="form-group">
+        <label>Год рождения:</label>
+        <input type="number" formControlName="birthYear" />
+      </div>
+
+      <div class="form-group">
+        <label>Группа:</label>
+        <select formControlName="groupId">
+          <option value="">Выберите группу...</option>
+          @for(group of groups; track group.id) {
+            <option [value]="group.id">{{ group.name }}</option>
+          }
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Курс:</label>
+        <input type="number" formControlName="course" />
+      </div>
+
+      <div class="form-group">
+        <label>Год поступления:</label>
+        <input type="number" formControlName="admissionYear" />
+      </div>
+      
+      <button class="btn" [disabled]="studentForm.invalid">Добавить</button>
+    </form>
+  </div>
+</div>

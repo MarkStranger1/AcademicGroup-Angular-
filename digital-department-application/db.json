@@ -1,0 +1,70 @@
+{
+  "groups": [
+    {
+      "id": "1",
+      "name": "6131-020402D"
+    },
+    {
+      "id": "2",
+      "name": "6132-020402D"
+    }
+  ],
+  "students": [
+    {
+      "id": "1",
+      "fullName": "Титов Артем Сергеевич",
+      "birthYear": 2003,
+      "groupId": 1,
+      "course": 1,
+      "admissionYear": 2025
+    },
+    {
+      "id": "2",
+      "fullName": "Сенгилейцев Никита Сергеевич",
+      "birthYear": 2003,
+      "groupId": "1",
+      "course": 1,
+      "admissionYear": 2025
+    },
+    {
+      "id": "3",
+      "fullName": "Гриднева Виктория Викторовна",
+      "birthYear": 1900,
+      "groupId": 1,
+      "course": 1,
+      "admissionYear": 2025
+    },
+    {
+      "id": "4",
+      "fullName": "Трухова Александра Сергеевна",
+      "birthYear": 2004,
+      "groupId": 2,
+      "course": 1,
+      "admissionYear": 2025
+    },
+    {
+      "id": "5",
+      "fullName": "Репп Михаил Алексеевич",
+      "birthYear": 2003,
+      "groupId": 2,
+      "course": 1,
+      "admissionYear": 2025
+    },
+    {
+      "id": "6",
+      "fullName": "Комаров Павел Борисович",
+      "birthYear": 2005,
+      "groupId": 2,
+      "course": 1,
+      "admissionYear": 2025
+    },
+    {
+      "id": "1762344961420",
+      "fullName": "Маркин Дмитрий Олегович",
+      "birthYear": 2021,
+      "groupId": "2",
+      "course": 1,
+      "admissionYear": 2025
+    }
+  ]
+}

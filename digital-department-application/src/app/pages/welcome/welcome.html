@@ -1,0 +1,21 @@
+<div class="welcome-container">
+  <div class="welcome-card">
+    <h1>Добро пожаловать!</h1>
+
+    @if (!userNameEntered) {
+      <p>Введите своё имя, чтобы продолжить:</p>
+
+      <input
+        type="text"
+        placeholder="Ваше имя"
+        [(ngModel)]="userName"
+        class="input-name"
+      />
+
+      <button class="btn" (click)="sayHello()">Поздороваться</button>
+    } @else {
+      <h2>Привет, {{ userName }}!</h2>
+      <button class="btn" (click)="goToAbout()">Узнать обо мне</button>
+    }
+  </div>
+</div>

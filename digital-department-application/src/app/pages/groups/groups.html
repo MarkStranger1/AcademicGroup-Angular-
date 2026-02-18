@@ -1,0 +1,33 @@
+<div class="groups-container">
+  <div class="group-card">
+    <h2>Выберите группу:</h2>
+
+    <select
+      class="group-select"
+      [(ngModel)]="selectedGroupId"
+      (change)="onGroupChange()"
+    >
+      <option [ngValue]="null" disabled>Выберите группу...</option>
+      @for (group of groups; track group.id) {
+        <option [ngValue]="group.id">{{ group.name }}</option>
+      }
+    </select>
+
+    @if (students.length > 0) {
+      <h3 style="margin-top: 20px;">Студенты группы:</h3>
+      <ul>
+        @for (student of students; track student.id) {
+          <li appHighlightYoung [birthYear]="+student.birthYear">
+            {{ student.fullName }} — {{ student.birthYear | century }} ({{ student.course }} курс)
+            <button (click)="editStudent(student.id)" class="edit-btn" title="Редактировать">
+              <span class="material-icons">edit</span>
+            </button>
+          </li>
+        }
+      </ul>
+    }
+
+    <button class="btn" (click)="goToAddStudent()">Добавить нового студента</button>
+
+  </div>
+</div>
